@@ -7,7 +7,7 @@
     "beacon":null,
     "mode":"1k2\/9k6* FSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"JHGM-7853-8293-9677-2181"
   },
   {
@@ -20,6 +20,39 @@
     "callsign":null,
     "status":"re-entered",
     "satnogs_id":"VWFS-8293-1536-2839-9284"
+  },
+  {
+    "name":"2026-257K",
+    "norad_id":"A1397",
+    "uplink":null,
+    "downlink":"435.905\/436.905",
+    "beacon":null,
+    "mode":"19k2 FSK LoRa",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
+  },
+  {
+    "name":"2026-257M",
+    "norad_id":"A1399",
+    "uplink":null,
+    "downlink":"435.905\/436.905",
+    "beacon":null,
+    "mode":"19k2 FSK LoRa",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
+  },
+  {
+    "name":"2026-257N",
+    "norad_id":"A1400",
+    "uplink":null,
+    "downlink":"2286.000",
+    "beacon":null,
+    "mode":"800k",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
   },
   {
     "name":"239Alferov",
@@ -1262,7 +1295,7 @@
     "mode":"FM",
     "callsign":null,
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"KEYF-5448-8407-9851-1178"
   },
   {
     "name":"AO-51",
@@ -1273,7 +1306,7 @@
     "mode":"9k6 FSK",
     "callsign":"PECHO-11 12",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"KEYF-5448-8407-9851-1178"
   },
   {
     "name":"AO-51",
@@ -1284,7 +1317,7 @@
     "mode":"9k6 FSK",
     "callsign":"PACB-11 12",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"KEYF-5448-8407-9851-1178"
   },
   {
     "name":"AO-54",
@@ -1768,7 +1801,7 @@
     "mode":"4k8_GMSK CW",
     "callsign":"JS1YSD",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"IFKU-9201-2588-0809-6295"
   },
   {
     "name":"ARISSat-1",
@@ -1886,7 +1919,7 @@
     "uplink":null,
     "downlink":"2228.500",
     "beacon":null,
-    "mode":"1000k",
+    "mode":"1000k FM",
     "callsign":null,
     "status":"unknown",
     "satnogs_id":"VSVD-9788-3797-0897-1030"
@@ -1897,10 +1930,10 @@
     "uplink":null,
     "downlink":"2228.500",
     "beacon":null,
-    "mode":"FM",
+    "mode":"4000k FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"JCGX-9421-5043-8788-6925"
   },
   {
     "name":"ASELSAT",
@@ -1987,7 +2020,7 @@
     "beacon":null,
     "mode":"FM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"CMXD-4091-3803-4419-4347"
   },
   {
@@ -1998,7 +2031,7 @@
     "beacon":null,
     "mode":"FM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"QJNL-5424-7348-8857-3059"
   },
   {
@@ -2009,7 +2042,7 @@
     "beacon":null,
     "mode":"FM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"OEXL-4354-2785-0001-5027"
   },
   {
@@ -2208,7 +2241,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"VTBR-6089-1531-5823-3313"
   },
   {
     "name":"AstroLine-3",
@@ -2219,7 +2252,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"WFYK-2519-5300-1248-5554"
   },
   {
     "name":"AstroLine-4",
@@ -2838,6 +2871,39 @@
     "satnogs_id":"WJHX-1326-6381-8250-7903"
   },
   {
+    "name":"Binar-5",
+    "norad_id":null,
+    "uplink":null,
+    "downlink":"437.750",
+    "beacon":null,
+    "mode":"1k2\/9k6\/19k2 GFSK",
+    "callsign":null,
+    "status":"to be launched",
+    "satnogs_id":null
+  },
+  {
+    "name":"Binar-6",
+    "norad_id":null,
+    "uplink":null,
+    "downlink":"437.850",
+    "beacon":null,
+    "mode":"1k2\/9k6\/19k2 GFSK",
+    "callsign":null,
+    "status":"to be launched",
+    "satnogs_id":null
+  },
+  {
+    "name":"Binar-7",
+    "norad_id":null,
+    "uplink":null,
+    "downlink":"437.725",
+    "beacon":null,
+    "mode":"1k2\/9k6\/19k2 GFSK",
+    "callsign":null,
+    "status":"to be launched",
+    "satnogs_id":null
+  },
+  {
     "name":"Bion-M1",
     "norad_id":"39130",
     "uplink":null,
@@ -3043,7 +3109,7 @@
     "beacon":"437.375",
     "mode":"4k8 GMSK APRS CW*",
     "callsign":"JG6YOW",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DWWV-4312-0144-3164-0720"
   },
   {
@@ -3704,7 +3770,7 @@
     "mode":"4k8*\/9k6 FSK",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"QPJC-5078-6407-7913-6066"
   },
   {
     "name":"BRO-23",
@@ -4935,7 +5001,7 @@
     "beacon":null,
     "mode":"2k4*\/9k6\/38k4 FSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"EIOW-0233-5270-5407-2865"
   },
   {
@@ -5222,7 +5288,7 @@
     "mode":"9k6_GFSK",
     "callsign":"DP2TOA B C",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"IDCF-6787-0480-8773-9835"
   },
   {
     "name":"CNUSail-1",
@@ -5474,7 +5540,7 @@
     "beacon":null,
     "mode":"9k6 GMSK",
     "callsign":"CONT11",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"RLGA-3050-8635-4193-2562"
   },
   {
@@ -6442,7 +6508,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"RS21S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"KILB-3720-6406-0699-8042"
   },
   {
@@ -6607,7 +6673,7 @@
     "beacon":null,
     "mode":"9k6*\/19k2 GMSK 1M BPSK",
     "callsign":"CUTE",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YMFQ-1347-4330-8510-2436"
   },
   {
@@ -6707,7 +6773,7 @@
     "mode":null,
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"AHJK-2521-3526-2646-5537"
   },
   {
     "name":"CyBEEsat",
@@ -6926,7 +6992,7 @@
     "beacon":null,
     "mode":"1k2 BPSK",
     "callsign":"DLFIC3",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"TNXT-1653-3073-9102-5159"
   },
   {
@@ -7114,7 +7180,7 @@
     "mode":"4k8_GMSK 9k6_FSK",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"HWUY-3165-6126-0472-2513"
   },
   {
     "name":"Diwata-2",
@@ -7289,7 +7355,7 @@
     "beacon":"437.375",
     "mode":"4k8 GMSK APRS CW*",
     "callsign":"JG6YOW",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DWWV-4312-0144-3164-0720"
   },
   {
@@ -7454,7 +7520,7 @@
     "beacon":"145.980",
     "mode":"1k2 BPSK CW",
     "callsign":"4X4HSL",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"KVVP-7917-6314-8782-3778"
   },
   {
@@ -7542,7 +7608,7 @@
     "beacon":null,
     "mode":"4k8*\/9k6 GMSK",
     "callsign":"DP2GOS",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"VLTM-4130-8711-4931-9078"
   },
   {
@@ -7575,7 +7641,7 @@
     "beacon":null,
     "mode":"4k8*\/9k6 GMSK",
     "callsign":"DP1GOS",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"QTXY-8933-7836-7484-6250"
   },
   {
@@ -7818,7 +7884,7 @@
     "mode":null,
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"TNIF-9489-4101-4135-4428"
   },
   {
     "name":"eLEAF-01",
@@ -8181,7 +8247,7 @@
     "mode":"9k6 FSK",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"ZRPV-6317-0836-0013-3209"
   },
   {
     "name":"ERNST",
@@ -9380,7 +9446,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"UXDF-7145-0226-0381-5867"
   },
   {
     "name":"FossaSat-2E23",
@@ -9424,7 +9490,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"XLDB-7538-3591-1202-4298"
   },
   {
     "name":"FOSSASat-2E27",
@@ -9517,7 +9583,7 @@
   {
     "name":"FO-12",
     "norad_id":"16909",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -9539,7 +9605,7 @@
   {
     "name":"FO-20",
     "norad_id":"20480",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -9561,7 +9627,7 @@
   {
     "name":"FO-29",
     "norad_id":"24278",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -9643,7 +9709,7 @@
     "beacon":"435.900\/437.075*",
     "mode":"9k6\/38k4FSK pi\/4QPSK CW*",
     "callsign":"JS1YAV",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"MCYZ-8515-1099-2288-3521"
   },
   {
@@ -9687,7 +9753,7 @@
     "beacon":null,
     "mode":"VHF\/UHF SSB",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"THLP-9709-3501-8618-5195"
   },
   {
@@ -9698,7 +9764,7 @@
     "beacon":null,
     "mode":"VHF\/UHF FM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"THLP-9709-3501-8618-5195"
   },
   {
@@ -9709,7 +9775,7 @@
     "beacon":"435.570",
     "mode":"UHF_CW",
     "callsign":"BJ1SO",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"THLP-9709-3501-8618-5195"
   },
   {
@@ -9720,7 +9786,7 @@
     "beacon":null,
     "mode":"4k8 GMSK image data",
     "callsign":"CAS5A",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"THLP-9709-3501-8618-5195"
   },
   {
@@ -10084,7 +10150,7 @@
     "mode":"1k2*\/9k6_BPSK FM",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"ZXKF-7497-4419-0567-7683"
   },
   {
     "name":"GEMS2-Amethyst",
@@ -10293,7 +10359,7 @@
     "mode":null,
     "callsign":null,
     "status":"non-amateur",
-    "satnogs_id":null
+    "satnogs_id":"AXDZ-3449-9013-6666-4828"
   },
   {
     "name":"GEO-KOMPSAT-2B",
@@ -10510,7 +10576,7 @@
     "uplink":null,
     "downlink":"2247.320\/2250.240",
     "beacon":null,
-    "mode":null,
+    "mode":"64k",
     "callsign":null,
     "status":"unknown",
     "satnogs_id":null
@@ -10534,7 +10600,7 @@
     "beacon":"435.430",
     "mode":"9k6 GMSK CW",
     "callsign":"RS59S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YDID-3447-4202-8525-9942"
   },
   {
@@ -10689,7 +10755,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"RTQY-5459-1602-5776-1173"
   },
   {
     "name":"Grifon-4",
@@ -10853,18 +10919,18 @@
     "beacon":null,
     "mode":"9k6_FSK",
     "callsign":"XW1JMF",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"CAOL-2416-3135-3240-8425"
   },
   {
     "name":"GYEONGGISat-2A",
     "norad_id":"A0950",
     "uplink":null,
-    "downlink":null,
+    "downlink":"2229.438",
     "beacon":null,
-    "mode":null,
-    "callsign":"unknown",
-    "status":null,
+    "mode":"64k",
+    "callsign":null,
+    "status":"unknown",
     "satnogs_id":null
   },
   {
@@ -10947,10 +11013,10 @@
   {
     "name":"HADES-L",
     "norad_id":"A1102",
-    "uplink":null,
+    "uplink":"29.472",
     "downlink":"436.665",
     "beacon":null,
-    "mode":"800 FSK",
+    "mode":"800 FSK USB\/FM",
     "callsign":null,
     "status":"active",
     "satnogs_id":null
@@ -11172,7 +11238,7 @@
     "beacon":"437.350\/437.644*",
     "mode":"FM 9k6 BPSK",
     "callsign":"BI4ST",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YFPC-1248-4077-8296-8715"
   },
   {
@@ -11425,7 +11491,7 @@
     "beacon":"145.900",
     "mode":"1k2AFSK\/9k6\/13k6GMSK CW",
     "callsign":"JL3ZKS",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ZVPZ-0777-4479-4472-0152"
   },
   {
@@ -11557,7 +11623,7 @@
     "beacon":"435.430",
     "mode":"9k6 GMSK CW",
     "callsign":"RS59S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YDID-3447-4202-8525-9942"
   },
   {
@@ -11866,18 +11932,18 @@
     "mode":"125k_LoRa",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"RIXQ-1376-3394-8953-1631"
   },
   {
-    "name":"HUILIANWANG-DIGUI-81",
+    "name":"Hulianwang-Digui-81",
     "norad_id":"65313",
     "uplink":null,
-    "downlink":"2244.575",
+    "downlink":"2244.475",
     "beacon":null,
-    "mode":"FM",
+    "mode":"50k_FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"MJVC-0947-3257-8308-2985"
   },
   {
     "name":"Humsat-D",
@@ -11887,7 +11953,7 @@
     "beacon":"437.325",
     "mode":"1k2 MSK CW",
     "callsign":"HUMDE",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ISTU-1593-3487-2251-7574"
   },
   {
@@ -11975,7 +12041,7 @@
     "beacon":null,
     "mode":"200 USB",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ZMUU-1298-3682-9426-1829"
   },
   {
@@ -12041,7 +12107,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"RS66S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DQTX-7069-3845-7154-3428"
   },
   {
@@ -13038,12 +13104,12 @@
     "name":"ICEYE-X80",
     "norad_id":"69893",
     "uplink":null,
-    "downlink":null,
+    "downlink":"2263.500",
     "beacon":null,
     "mode":null,
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"IQQO-4323-5229-0570-5000"
   },
   {
     "name":"ICEYE-X81",
@@ -13065,11 +13131,11 @@
     "mode":"FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"ZKFT-3874-4623-2229-7096"
   },
   {
     "name":"ICEYE-X83",
-    "norad_id":null,
+    "norad_id":"A0889",
     "uplink":null,
     "downlink":null,
     "beacon":null,
@@ -13080,11 +13146,11 @@
   },
   {
     "name":"ICEYE-X84",
-    "norad_id":null,
-    "uplink":"2263.500",
-    "downlink":null,
+    "norad_id":"A1122",
+    "uplink":null,
+    "downlink":"2263.500",
     "beacon":null,
-    "mode":null,
+    "mode":"150k",
     "callsign":null,
     "status":"unknown",
     "satnogs_id":null
@@ -13124,9 +13190,9 @@
   },
   {
     "name":"ICEYE-X88",
-    "norad_id":null,
-    "uplink":"2276.000",
-    "downlink":null,
+    "norad_id":"A1123",
+    "uplink":null,
+    "downlink":"2276.000",
     "beacon":null,
     "mode":null,
     "callsign":null,
@@ -13135,9 +13201,9 @@
   },
   {
     "name":"ICEYE-X109",
-    "norad_id":null,
+    "norad_id":"A1124",
     "uplink":null,
-    "downlink":null,
+    "downlink":"2269.700",
     "beacon":null,
     "mode":null,
     "callsign":null,
@@ -13146,11 +13212,11 @@
   },
   {
     "name":"ICEYE-X110",
-    "norad_id":null,
+    "norad_id":"A1125",
     "uplink":null,
-    "downlink":null,
+    "downlink":"2263.500",
     "beacon":null,
-    "mode":null,
+    "mode":"150k",
     "callsign":null,
     "status":"unknown",
     "satnogs_id":null
@@ -13361,7 +13427,7 @@
     "beacon":null,
     "mode":"9k6 GFSK",
     "callsign":"BCT",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"KAEG-9794-2542-4829-8548"
   },
   {
@@ -13504,7 +13570,7 @@
     "beacon":null,
     "mode":"9k6 GMSK",
     "callsign":"INT1KP",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ZPXA-7109-5221-3293-0780"
   },
   {
@@ -13791,7 +13857,7 @@
     "mode":"FM",
     "callsign":null,
     "status":"inactive",
-    "satnogs_id":"MGLA-5261-8948-0167-0526"
+    "satnogs_id":"UQKX-0360-6571-5279-5297"
   },
   {
     "name":"ION-SCV-023",
@@ -13806,7 +13872,7 @@
   },
   {
     "name":"ION-SCV-024",
-    "norad_id":null,
+    "norad_id":"A0919",
     "uplink":null,
     "downlink":"2245.501",
     "beacon":null,
@@ -13817,7 +13883,7 @@
   },
   {
     "name":"ION-SCV-025",
-    "norad_id":null,
+    "norad_id":"A0925",
     "uplink":null,
     "downlink":"2243.501",
     "beacon":null,
@@ -14081,11 +14147,11 @@
   },
   {
     "name":"IRIDE-MS1-EAGLET-2-23",
-    "norad_id":null,
+    "norad_id":"A0918",
     "uplink":null,
-    "downlink":null,
+    "downlink":"2240.000",
     "beacon":null,
-    "mode":null,
+    "mode":"150k",
     "callsign":null,
     "status":"unknown",
     "satnogs_id":null
@@ -14318,7 +14384,7 @@
     "beacon":null,
     "mode":"4k8*\/9k6 GMSK",
     "callsign":"DP2GOS",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"VLTM-4130-8711-4931-9078"
   },
   {
@@ -14539,7 +14605,7 @@
     "mode":"9k6 GFSK",
     "callsign":"JACK001",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"HWSK-3928-3901-7383-3031"
   },
   {
     "name":"Jack-002",
@@ -14687,7 +14753,7 @@
   {
     "name":"JAS-1",
     "norad_id":"16909",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -14709,7 +14775,7 @@
   {
     "name":"JAS-1b",
     "norad_id":"20480",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -14731,7 +14797,7 @@
   {
     "name":"JAS-2",
     "norad_id":"24278",
-    "uplink":"145.85\/87\/89\/91",
+    "uplink":"145.850\/870\/890\/910",
     "downlink":"435.910",
     "beacon":null,
     "mode":"1k2 JAS",
@@ -15551,7 +15617,7 @@
     "mode":"9k6*GFSK SSDV CW",
     "callsign":"OK0KST",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"PCVZ-1444-3446-1456-5852"
   },
   {
     "name":"Kowsar-1.5",
@@ -15573,7 +15639,7 @@
     "mode":"1k2_AFSK 9k6*GFSK",
     "callsign":"KOYOSC",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"YZNT-7399-1272-5956-2962"
   },
   {
     "name":"KOYOH",
@@ -15804,7 +15870,7 @@
     "mode":"4k8 MSK",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"VFAW-1957-0148-9612-7991"
   },
   {
     "name":"K-Rad-Cube",
@@ -16353,7 +16419,7 @@
     "beacon":"400.960",
     "mode":"4k8_GMSK CW",
     "callsign":"LEOPARD",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"VHUA-6134-1551-1624-5953"
   },
   {
@@ -16651,7 +16717,7 @@
     "mode":"1k2_AFSK 9k6*_GFSK",
     "callsign":"RS83S",
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"JXLH-6916-5606-6524-3299"
   },
   {
     "name":"Loft-EarthDaily-8",
@@ -16749,7 +16815,7 @@
     "beacon":null,
     "mode":"9k6\/19k2\/40k0* GFSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"WNZE-1061-4511-0110-9001"
   },
   {
@@ -16760,7 +16826,7 @@
     "beacon":null,
     "mode":"9k6 BPSK FM",
     "callsign":"ON02CN",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"PEAF-6165-8245-0396-3965"
   },
   {
@@ -16808,7 +16874,7 @@
     "satnogs_id":"MGQA-3984-9891-9370-1393"
   },
   {
-    "name":"Luca",
+    "name":"Luca-1",
     "norad_id":"67287",
     "uplink":null,
     "downlink":"437.180",
@@ -16816,7 +16882,7 @@
     "mode":"2k4*\/4k8 GMSK_USP",
     "callsign":"RS90S",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"KGYQ-5715-2443-6319-9345"
   },
   {
     "name":"Lucky-7",
@@ -16948,7 +17014,7 @@
     "mode":"1k2AFSK 9k6GMSK 19k2GMSK CW*",
     "callsign":"JJ2YXG",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"ETDH-8018-5584-9131-3443"
   },
   {
     "name":"MAGNARO-II-Tigris",
@@ -16959,7 +17025,7 @@
     "mode":"1k2AFSK 9k6GMSK 19k2GMSK CW*",
     "callsign":"JJ2YXF",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"ETDH-8018-5584-9131-3443"
   },
   {
     "name":"MakerSat-0",
@@ -17080,7 +17146,7 @@
     "mode":"9k6*GFSK SSDV CW",
     "callsign":"OM9MAR",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"FZQD-0263-2257-6241-5637"
   },
   {
     "name":"MARIO",
@@ -17442,7 +17508,7 @@
     "beacon":"435.800",
     "mode":"1k2 BPSK SSB",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ANJN-0857-0652-4935-2307"
   },
   {
@@ -17542,7 +17608,7 @@
     "mode":"4k8_GMSK FM",
     "callsign":null,
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"RGHP-8697-5632-9467-2081"
   },
   {
     "name":"MicroDragon",
@@ -17861,7 +17927,7 @@
     "mode":null,
     "callsign":"RS96S",
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"UZUI-7870-5901-9015-6833"
   },
   {
     "name":"MOVE-2",
@@ -17937,7 +18003,7 @@
     "beacon":null,
     "mode":"12.5k GMSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"NVJW-1778-4425-6707-0234"
   },
   {
@@ -17959,7 +18025,7 @@
     "beacon":"437.345",
     "mode":"2GMSK CW",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"AGJP-1224-9255-0586-8359"
   },
   {
@@ -17970,7 +18036,7 @@
     "beacon":null,
     "mode":"9k6 GMSK",
     "callsign":"3B8MIR",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"VIIQ-5994-5073-6455-6748"
   },
   {
@@ -17981,7 +18047,7 @@
     "beacon":"435.800",
     "mode":"1k2 BPSK SSB",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"ANJN-0857-0652-4935-2307"
   },
   {
@@ -18059,7 +18125,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"WVCI-2338-9266-5261-4671"
   },
   {
     "name":"MUNAL",
@@ -18289,7 +18355,7 @@
     "beacon":null,
     "mode":"2k4\/4k8\/9k6* GMSK_USP",
     "callsign":"RS49S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"VMNV-8729-6815-0607-7666"
   },
   {
@@ -18300,7 +18366,7 @@
     "beacon":null,
     "mode":"1k2 BPSK",
     "callsign":"RTAF-1",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"MPAB-6491-6577-2634-7004"
   },
   {
@@ -18311,7 +18377,7 @@
     "beacon":null,
     "mode":"1k2 BPSK",
     "callsign":"NAPA2",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"GEJQ-5981-2710-6410-2156"
   },
   {
@@ -18345,7 +18411,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"S3809A\/9B",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"SUUO-2809-0177-0542-2025"
   },
   {
     "name":"NasbSat-2",
@@ -18740,7 +18806,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18751,7 +18817,7 @@
     "beacon":null,
     "mode":"APT",
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"CLVL-1708-0584-5360-1752"
   },
   {
@@ -18762,7 +18828,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18773,7 +18839,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18784,7 +18850,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18795,7 +18861,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"FWED-8162-6651-9503-1227"
   },
   {
@@ -18806,7 +18872,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18817,7 +18883,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18828,7 +18894,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"RQTU-0962-4589-7454-8433"
   },
   {
@@ -18839,7 +18905,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18850,7 +18916,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18861,7 +18927,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18872,7 +18938,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18883,7 +18949,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18894,7 +18960,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"FSYV-6957-0977-9643-9047"
   },
   {
@@ -18905,7 +18971,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":null
   },
   {
@@ -18927,7 +18993,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"SWSC-0362-2710-3817-5254"
   },
   {
@@ -18938,7 +19004,7 @@
     "beacon":null,
     "mode":null,
     "callsign":null,
-    "status":"weather sat",
+    "status":"inactive",
     "satnogs_id":"LSCG-5988-6402-6624-6585"
   },
   {
@@ -19224,7 +19290,7 @@
     "beacon":"436.235",
     "mode":"500 GFSK RTTY* CW",
     "callsign":"AM9NPQ",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"BZWR-6172-2785-3507-5423"
   },
   {
@@ -19313,7 +19379,7 @@
     "mode":"38k4*\/250k_FSK FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":"BEGI-7054-4748-0481-3930"
+    "satnogs_id":"YEEE-7340-7726-4018-8919"
   },
   {
     "name":"NuLink-2",
@@ -19324,7 +19390,7 @@
     "mode":"38k4*\/250k_FSK FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"REYA-7757-1619-4009-9971"
   },
   {
     "name":"NuLIoN",
@@ -19915,7 +19981,7 @@
     "uplink":null,
     "downlink":"400.500",
     "beacon":null,
-    "mode":"38k4 GFSK",
+    "mode":"40k GFSK",
     "callsign":null,
     "status":"active",
     "satnogs_id":null
@@ -19951,7 +20017,7 @@
     "mode":"38k4 GFSK",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":"TNIF-9489-4101-4135-4428"
+    "satnogs_id":null
   },
   {
     "name":"OUFTI-1",
@@ -20292,7 +20358,7 @@
     "mode":"9k6 GFSK",
     "callsign":"PEARLB",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"UOPM-9818-0116-8045-5386"
   },
   {
     "name":"PEARL-1C",
@@ -20929,7 +20995,7 @@
     "beacon":null,
     "mode":"1k2*\/9k6 BPSK FM",
     "callsign":"PICSAT",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"HJCD-0974-5560-7412-4382"
   },
   {
@@ -21194,7 +21260,7 @@
     "mode":"LoRa",
     "callsign":"RS71S",
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"EVRJ-3332-4264-7494-9956"
   },
   {
     "name":"Polytech-Universe-5",
@@ -21205,7 +21271,7 @@
     "mode":"LoRa",
     "callsign":"RS70S",
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"ZLTQ-9575-6465-7964-8959"
   },
   {
     "name":"Polytech-Universe-6",
@@ -21318,7 +21384,7 @@
     "satnogs_id":"HIEK-3729-5596-2727-4744"
   },
   {
-    "name":"PRAETORIAN-SDA_610",
+    "name":"Praetorian-SDA_610",
     "norad_id":"65573",
     "uplink":null,
     "downlink":"2225.671",
@@ -21327,6 +21393,17 @@
     "callsign":null,
     "status":"unknown",
     "satnogs_id":"YSAU-4873-0519-1551-5088"
+  },
+  {
+    "name":"Praetorian-SDA_613",
+    "norad_id":"65576",
+    "uplink":null,
+    "downlink":"2225.677",
+    "beacon":null,
+    "mode":"FM",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":"HNRR-7008-7143-5842-4859"
   },
   {
     "name":"Pratham",
@@ -22481,7 +22558,7 @@
     "mode":"9k6_GFSK",
     "callsign":"SP5Q",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"VCDK-6912-2495-5415-3885"
   },
   {
     "name":"ReshUCube-1",
@@ -22621,7 +22698,7 @@
     "uplink":null,
     "downlink":"436.750",
     "beacon":"2202.000",
-    "mode":"9k6 FSK",
+    "mode":"9k6 GMSK",
     "callsign":"FX6FRD",
     "status":"active",
     "satnogs_id":"AEYC-6866-6455-5236-7157"
@@ -23217,7 +23294,7 @@
     "beacon":"436.200",
     "mode":"9k6 GFSK CW",
     "callsign":"RS51S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"UKBO-2090-2618-8439-9299"
   },
   {
@@ -23636,7 +23713,7 @@
     "mode":"FM",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":"TNIF-9489-4101-4135-4428"
+    "satnogs_id":null
   },
   {
     "name":"Satoro-T2",
@@ -24141,7 +24218,7 @@
     "beacon":"436.370",
     "mode":"9k6 BPSK",
     "callsign":"MXSAT",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"UFIT-6008-6845-0096-1151"
   },
   {
@@ -24153,7 +24230,7 @@
     "mode":"4k8 GMSK FM",
     "callsign":"HUBBLE4",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"JCGX-9421-5043-8788-6925"
   },
   {
     "name":"SharjahSat-1",
@@ -24196,7 +24273,7 @@
     "beacon":null,
     "mode":"9k6 GFSK",
     "callsign":"SHIELD",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"CWSD-1294-0245-2449-1685"
   },
   {
@@ -24801,7 +24878,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2329",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"CYOX-9810-7226-8589-8352"
   },
   {
@@ -24812,7 +24889,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2330",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"BFUM-8692-8299-8436-2228"
   },
   {
@@ -24823,7 +24900,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2331",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"IVCK-0330-2812-2301-8665"
   },
   {
@@ -24834,7 +24911,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2332",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"EHDK-3254-3608-4037-6765"
   },
   {
@@ -24911,7 +24988,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2339",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"QXYV-7911-9423-9188-9035"
   },
   {
@@ -25000,7 +25077,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2356",
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"LOCL-1140-8658-9838-2019"
   },
   {
     "name":"SITRO-AIS-60",
@@ -25022,7 +25099,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2349",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"XXPR-1027-0141-8746-6073"
   },
   {
     "name":"SITRO-AIS-62",
@@ -25088,7 +25165,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"SC2354",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"VQCA-1825-2248-2253-6001"
   },
   {
     "name":"SIT-2086",
@@ -25234,6 +25311,17 @@
     "satnogs_id":"OOWE-8073-4789-5817-7258"
   },
   {
+    "name":"Slippers2Sat",
+    "norad_id":"67001",
+    "uplink":null,
+    "downlink":"437.375",
+    "beacon":null,
+    "mode":"4800 GFSK",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
+  },
+  {
     "name":"SMEX-9",
     "norad_id":"31304",
     "uplink":null,
@@ -25263,7 +25351,7 @@
     "beacon":null,
     "mode":"12.5k GMSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"NVJW-1778-4425-6707-0234"
   },
   {
@@ -25286,7 +25374,7 @@
     "mode":null,
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"SQUT-7613-1641-7675-7260"
   },
   {
     "name":"SNAPPY",
@@ -25385,7 +25473,7 @@
     "mode":"9k6 GMSK",
     "callsign":"DS0DH0",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"XTRR-5991-3253-2558-8964"
   },
   {
     "name":"SNUGLITE-III-HANA",
@@ -25527,7 +25615,7 @@
     "beacon":"437.503",
     "mode":"1k2 AFSK CW*",
     "callsign":"DP0TUD",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"FVYN-9469-5031-2236-7972"
   },
   {
@@ -25549,7 +25637,7 @@
     "beacon":null,
     "mode":"9k6 GMSK",
     "callsign":"DP2TUD",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"CNSB-9144-5783-1816-8289"
   },
   {
@@ -25740,6 +25828,28 @@
     "satnogs_id":"MIAF-5680-8845-1005-1215"
   },
   {
+    "name":"SO-131",
+    "norad_id":"A1101",
+    "uplink":"145.925",
+    "downlink":"436.888",
+    "beacon":"436.888",
+    "mode":"200*\/800 FSK FM CW",
+    "callsign":null,
+    "status":"active",
+    "satnogs_id":null
+  },
+  {
+    "name":"SO-132",
+    "norad_id":"A1102",
+    "uplink":"29.472",
+    "downlink":"436.665",
+    "beacon":null,
+    "mode":"800 FSK USB\/FM",
+    "callsign":null,
+    "status":"active",
+    "satnogs_id":null
+  },
+  {
     "name":"SPACEANT-D",
     "norad_id":"58290",
     "uplink":null,
@@ -25781,6 +25891,39 @@
     "mode":"9k6 FSK",
     "callsign":null,
     "status":"re-entered",
+    "satnogs_id":null
+  },
+  {
+    "name":"SPACEMOBILE-11",
+    "norad_id":"A0241",
+    "uplink":null,
+    "downlink":"434.100*\/439.500",
+    "beacon":null,
+    "mode":"2k4 FSK",
+    "callsign":null,
+    "status":"active",
+    "satnogs_id":null
+  },
+  {
+    "name":"SPACEMOBILE-12",
+    "norad_id":"A0242",
+    "uplink":null,
+    "downlink":"434.100\/439.500",
+    "beacon":null,
+    "mode":"2k4 FSK",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
+  },
+  {
+    "name":"SPACEMOBILE-13",
+    "norad_id":"A0243",
+    "uplink":null,
+    "downlink":"434.100\/439.500",
+    "beacon":null,
+    "mode":"2k4 FSK",
+    "callsign":null,
+    "status":"unknown",
     "satnogs_id":null
   },
   {
@@ -25890,7 +26033,7 @@
     "beacon":null,
     "mode":"4k8*\/9k6 GMSK",
     "callsign":"DP1GOS",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"QTXY-8933-7836-7484-6250"
   },
   {
@@ -26000,7 +26143,7 @@
     "beacon":null,
     "mode":"9k6 FSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"QFRO-8807-8086-2793-1420"
   },
   {
@@ -26012,7 +26155,7 @@
     "mode":"9k6 GMSK",
     "callsign":"6K0FX",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"WNIW-3579-8441-1864-2418"
   },
   {
     "name":"SPOC",
@@ -26166,17 +26309,6 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"re-entered",
-    "satnogs_id":null
-  },
-  {
-    "name":"SSPICY Otter",
-    "norad_id":null,
-    "uplink":null,
-    "downlink":"400.500",
-    "beacon":null,
-    "mode":"38k4 GFSK",
-    "callsign":null,
-    "status":"unknown",
     "satnogs_id":null
   },
   {
@@ -27078,7 +27210,7 @@
     "beacon":null,
     "mode":"2k4\/4k8*GMSK_USP",
     "callsign":"RS23S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YOQT-9019-0118-9280-5437"
   },
   {
@@ -28211,7 +28343,7 @@
     "beacon":null,
     "mode":"9k6 GMSK\/5M OFDM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"RQIQ-3113-9381-2241-7916"
   },
   {
@@ -28233,7 +28365,7 @@
     "beacon":null,
     "mode":"9k6 GMSK\/5M OFDM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DWZS-2247-2262-5163-7605"
   },
   {
@@ -28468,6 +28600,17 @@
     "satnogs_id":null
   },
   {
+    "name":"TORGA",
+    "norad_id":"A0802",
+    "uplink":null,
+    "downlink":"2241.900",
+    "beacon":null,
+    "mode":"200k",
+    "callsign":null,
+    "status":"unknown",
+    "satnogs_id":null
+  },
+  {
     "name":"TORO",
     "norad_id":"60530",
     "uplink":null,
@@ -28509,7 +28652,7 @@
     "mode":"9k6_GFSK",
     "callsign":"DP2CTP",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"DJIM-7578-9695-9423-8641"
   },
   {
     "name":"TOM-2",
@@ -28520,7 +28663,7 @@
     "mode":"9k6_GFSK",
     "callsign":"DP2CTP",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"SKCR-7506-5885-9369-1623"
   },
   {
     "name":"TOM-3",
@@ -28531,7 +28674,7 @@
     "mode":"9k6_GFSK",
     "callsign":"DP2CTP",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"HWNI-0814-4699-2907-4799"
   },
   {
     "name":"TO-31",
@@ -28652,7 +28795,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"MBER-8033-7408-5480-3754"
   },
   {
     "name":"TriSat-3",
@@ -28663,7 +28806,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"MBER-8033-7408-5480-3754"
   },
   {
     "name":"TriSat-4",
@@ -28674,7 +28817,7 @@
     "mode":"LoRa",
     "callsign":null,
     "status":"unknown",
-    "satnogs_id":null
+    "satnogs_id":"ZTRK-7909-6966-9082-0974"
   },
   {
     "name":"TriSat-S",
@@ -28904,7 +29047,7 @@
     "beacon":"437.730",
     "mode":"9k6 GFSK CW",
     "callsign":"RS78S",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"RUKR-0716-8781-6957-0828"
   },
   {
@@ -29030,7 +29173,7 @@
   },
   {
     "name":"T_MicroSat-3",
-    "norad_id":null,
+    "norad_id":"A1134",
     "uplink":null,
     "downlink":"401.025",
     "beacon":null,
@@ -29041,7 +29184,7 @@
   },
   {
     "name":"T_MicroSat-4",
-    "norad_id":null,
+    "norad_id":"A1135",
     "uplink":null,
     "downlink":"401.025",
     "beacon":null,
@@ -29074,13 +29217,13 @@
   },
   {
     "name":"UASAT-NANO",
-    "norad_id":null,
+    "norad_id":"A0951",
     "uplink":null,
-    "downlink":"2243.500\/2246.200",
+    "downlink":"2243.500*\/2246.200",
     "beacon":null,
-    "mode":null,
+    "mode":"38k4",
     "callsign":null,
-    "status":"unknown",
+    "status":"active",
     "satnogs_id":null
   },
   {
@@ -30027,7 +30170,7 @@
     "mode":"1k2 AFSK",
     "callsign":"DP0UWE",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"CGMT-5199-7407-2295-0364"
   },
   {
     "name":"UWE-2",
@@ -30038,7 +30181,7 @@
     "mode":"1k2 AFSK CW",
     "callsign":"DP0UWF",
     "status":"inactive",
-    "satnogs_id":null
+    "satnogs_id":"VHKX-7260-2786-7169-5523"
   },
   {
     "name":"UWE-3",
@@ -30191,7 +30334,7 @@
     "beacon":"437.375",
     "mode":"1k2 AFSK CW",
     "callsign":"JG6YBW",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"NFQJ-3321-9747-8579-9505"
   },
   {
@@ -30521,7 +30664,7 @@
     "beacon":null,
     "mode":"1k2\/4k8*\/9k6 MSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DJWH-7860-9983-7310-6047"
   },
   {
@@ -30642,7 +30785,7 @@
     "beacon":null,
     "mode":"1k2\/9k6* FSK",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"JHGM-7853-8293-9677-2181"
   },
   {
@@ -30829,7 +30972,7 @@
     "beacon":null,
     "mode":"9k6 GMSK\/5M OFDM",
     "callsign":null,
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"DWZS-2247-2262-5163-7605"
   },
   {
@@ -31500,7 +31643,7 @@
     "beacon":null,
     "mode":"2k4 GMSK_USP",
     "callsign":"S3806A",
-    "status":"active",
+    "status":"re-entered",
     "satnogs_id":"YKBC-6296-0803-1334-4704"
   },
   {
@@ -31523,7 +31666,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"A0X9A\/9B",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"DSWV-1932-9005-0897-7687"
   },
   {
     "name":"Zorkiy-2M-6",
@@ -31556,7 +31699,7 @@
     "mode":"2k4 GMSK_USP",
     "callsign":"A0X8A\/8B",
     "status":"active",
-    "satnogs_id":null
+    "satnogs_id":"OXQR-5076-9059-4571-7711"
   },
   {
     "name":"Z-Sat",
