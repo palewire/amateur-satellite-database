@@ -1,0 +1,9 @@
+rules:
+  # Keep version-tagged Actions references until the template adopts SHA pinning.
+  unpinned-uses:
+    disable: true
+  # The ETL workflow commits refreshed data back to main with the checkout
+  # credentials. Turning persistence off would stop that commit, so leave it.
+  artipacked:
+    ignore:
+      - etl.yaml
