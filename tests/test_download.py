@@ -32,7 +32,9 @@ def test_satnogs_writes_csv_and_json(data_dir, monkeypatch):
 
 @pytest.mark.unit
 def test_je9pel_merges_ids_and_filters_active(data_dir, monkeypatch):
-    (data_dir / "satnogs.csv").write_text("sat_id,norad_cat_id\nAAA,25544.0\n")
+    (data_dir / "satnogs.csv").write_text(
+        "sat_id,norad_cat_id,status\nAAA,25544.0,alive\n"
+    )
     fake = pd.DataFrame({
         "name": [" ISS ", "OLD"],
         "norad_id": ["25544", "99999"],
@@ -52,6 +54,33 @@ def test_je9pel_merges_ids_and_filters_active(data_dir, monkeypatch):
     assert list(active.name) == ["ISS"]
     assert list(active.satnogs_id) == ["AAA"]
     assert "status" not in active.columns
+
+
+@pytest.mark.unit
+def test_je9pel_trusts_satnogs_about_reentry(data_dir, monkeypatch):
+    (data_dir / "satnogs.csv").write_text(
+        "sat_id,norad_cat_id,status\nAAA,25544.0,alive\nBBB,48868.0,re-entered\n"
+    )
+    fake = pd.DataFrame({
+        "name": ["ISS", "MO-112"],
+        "norad_id": ["25544", "48868"],
+        "uplink": ["", ""],
+        "downlink": ["", ""],
+        "beacon": ["", ""],
+        "mode": ["", ""],
+        "callsign": ["", ""],
+        "status": ["active", "active"],
+    })
+    monkeypatch.setattr(download.pd, "read_csv", _fake_read_csv(fake))
+    result = CliRunner().invoke(download.cli, ["je9pel"])
+    assert result.exit_code == 0, result.output
+    everything = pd.read_csv(data_dir / "amsat-all-frequencies.csv", dtype=str)
+    active = pd.read_csv(data_dir / "amsat-active-frequencies.csv", dtype=str)
+    assert dict(zip(everything.name, everything.status, strict=True)) == {
+        "ISS": "active",
+        "MO-112": "re-entered",
+    }
+    assert list(active.name) == ["ISS"]
 
 
 def _fake_read_csv(fake):

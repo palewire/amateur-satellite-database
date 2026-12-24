@@ -23,7 +23,7 @@ def satnogs() -> None:
 def je9pel() -> None:
     """Download data from JE9PEL's website."""
     # Download the data
-    url = "http://www.ne.jp/asahi/hamradio/je9pel/satslist.csv"
+    url = "https://www.ne.jp/asahi/hamradio/je9pel/satslist.csv"
     fields = [
         "name",
         "norad_id",
@@ -54,14 +54,26 @@ def je9pel() -> None:
     # Merge in SatNOGS ids
     satnogs = pd.read_csv(
         "./data/satnogs.csv",
-        usecols=["sat_id", "norad_cat_id"],
+        usecols=["sat_id", "norad_cat_id", "status"],
         dtype=str,
         engine="python",
-    ).rename(columns={"sat_id": "satnogs_id", "norad_cat_id": "norad_id"})
+    ).rename(
+        columns={
+            "sat_id": "satnogs_id",
+            "norad_cat_id": "norad_id",
+            "status": "satnogs_status",
+        }
+    )
     satnogs = satnogs[~pd.isnull(satnogs.norad_id)].copy()
     satnogs.norad_id = satnogs.norad_id.str.replace(".0", "", regex=False)
     merged = df.merge(satnogs, on="norad_id", how="left")
     assert len(merged) == len(df)
+
+    # JE9PEL sometimes keeps a satellite active after it has burned up. When
+    # SatNOGS says it re-entered, believe SatNOGS.
+    reentered = (merged.status == "active") & (merged.satnogs_status == "re-entered")
+    merged.loc[reentered, "status"] = "re-entered"
+    merged = merged.drop(columns=["satnogs_status"])
 
     # Write out
     merged.to_csv("./data/amsat-all-frequencies.csv", index=False)
