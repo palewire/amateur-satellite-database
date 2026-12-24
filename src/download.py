@@ -1,16 +1,17 @@
+"""Download the amateur satellite data from SatNOGS and JE9PEL."""
+
 import click
 import pandas as pd
 
 
 @click.group()
-def cli():
+def cli() -> None:
     """Download satellite data."""
-    pass
 
 
 @cli.command()
-def satnogs():
-    """Download data from JE9PEL's website."""
+def satnogs() -> None:
+    """Download data from the SatNOGS database."""
     url = "https://db.satnogs.org/api/satellites.json"
     df = pd.read_json(url)
     df.norad_cat_id = df.norad_cat_id.astype(int, errors="ignore")
@@ -19,7 +20,7 @@ def satnogs():
 
 
 @cli.command()
-def je9pel():
+def je9pel() -> None:
     """Download data from JE9PEL's website."""
     # Download the data
     url = "http://www.ne.jp/asahi/hamradio/je9pel/satslist.csv"

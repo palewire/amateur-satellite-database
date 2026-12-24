@@ -1,93 +1,76 @@
 name: Continuous deployment
+
+permissions:
+  contents: read
+
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  lint-python:
-    name: Lint Python code
-    runs-on: ubuntu-latest
-    steps:
-      - id: checkout
-        name: Checkout
-        uses: actions/checkout@v6
-
-      - id: setup-python
-        name: Setup Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: '3.9'
-          cache: 'pipenv'
-
-      - id: install-pipenv
-        name: Install pipenv
-        run: curl https://raw.githubusercontent.com/pypa/pipenv/master/get-pipenv.py | python
-        shell: bash
-
-      - id: install-python-dependencies
-        name: Install Python dependencies
-        run: pipenv install --dev --python=`which python`
-        shell: bash
-
-      - id: lint
-        name: Lint Python code
-        run: pipenv run flake8 ./ --verbose
-        shell: bash
-
-  mypy-python:
-    name: Static type check
+  check:
+    name: Check project
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
-
-      - id: setup-python
-        name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/checkout@v7
         with:
-          python-version: '3.9'
-          cache: 'pipenv'
+          persist-credentials: false
 
-      - id: install-pipenv
-        name: Install pipenv
-        run: curl https://raw.githubusercontent.com/pypa/pipenv/master/get-pipenv.py | python
-        shell: bash
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          # Exact uv version. Bump by hand; Dependabot does not track it.
+          version: "0.13.8"
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
 
-      - id: install-python-dependencies
-        name: Install Python dependencies
-        run: pipenv install --dev --python=`which python`
-        shell: bash
+      - name: Install Python dependencies
+        run: make install-dev
 
-      - id: mypy
-        name: Run mypy
-        run: pipenv run mypy ./ --ignore-missing-imports --verbose
-        shell: bash
+      - name: Run static checks
+        run: make check
+
+      - name: Prune uv cache
+        run: uv cache prune --ci
 
   test-python:
-    name: Test
+    name: Test Python code
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
-
-      - id: setup-python
-        name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/checkout@v7
         with:
-          python-version: '3.9'
-          cache: 'pipenv'
+          persist-credentials: false
 
-      - id: install-pipenv
-        name: Install pipenv
-        run: curl https://raw.githubusercontent.com/pypa/pipenv/master/get-pipenv.py | python
-        shell: bash
+      - id: install-uv
+        name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          # Exact uv version. Bump by hand; Dependabot does not track it.
+          version: "0.13.8"
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - id: install-python
+        name: Install Python
+        run: uv python install ${{ matrix.python }}
 
       - id: install-python-dependencies
         name: Install Python dependencies
-        run: pipenv install --dev --python=3.9
-        shell: bash
+        run: make install-test UV_PYTHON=${{ matrix.python }}
 
       - id: tests
         name: Run tests
-        run: pipenv run pytest
-        shell: bash
+        run: make test UV_PYTHON=${{ matrix.python }}
+
+      - name: Prune uv cache
+        run: uv cache prune --ci

@@ -5,19 +5,20 @@ Clone the repository. Move into the directory on your terminal.
 Install dependencies for development.
 
 ```sh
-pipenv install --dev
+make bootstrap
 ```
 
 Install pre-commit to run a battery of automatic quick fixes against your work.
 
 ```sh
-pipenv run pre-commit install
+uv run pre-commit install
 ```
 
-Run tests.
+Run the code checks, then the tests.
 
 ```sh
-pipenv run pytest
+make check
+make test
 ```
 
 ## Releasing

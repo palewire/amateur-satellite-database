@@ -1,5 +1,10 @@
 name: "Extract, transform and load"
 
+# The repository's default workflow token already has write access, so this line
+# only states what the commit step below has always relied on.
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
   schedule:
@@ -12,32 +17,34 @@ jobs:
     steps:
       - id: checkout
         name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
-      - name: Setup Python
-        uses: actions/setup-python@v6
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: '3.9'
-          cache: 'pipenv'
+          # Exact uv version. Bump by hand; Dependabot does not track it.
+          version: "0.13.8"
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
 
-      - name: Install pipenv
-        run: curl https://raw.githubusercontent.com/pypa/pipenv/master/get-pipenv.py | python
+      - name: Install Python
+        run: uv python install 3.14
 
       - name: Install Python dependencies
-        run: pipenv install --dev --python=`which python`
+        run: make install-etl UV_PYTHON=3.14
 
       - name: Download Satnogs
-        run: pipenv run python src/download.py satnogs
+        run: uv run --no-dev --locked python src/download.py satnogs
 
       - name: Download je9pel
-        run: pipenv run python src/download.py je9pel
+        run: uv run --no-dev --locked python src/download.py je9pel
 
       - name: Commit
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
           git config pull.rebase false
-          git pull origin $GITHUB_REF
+          git pull origin "$GITHUB_REF"
           git add ./data
           git commit -m "Added latest ETL" --author="palewire <palewire@users.noreply.github.com>" && git push || true
         shell: bash

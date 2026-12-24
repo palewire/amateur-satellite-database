@@ -1,0 +1,123 @@
+[project]
+name = "amateur-satellite-database"
+version = "0.0.0"
+description = "A machine-readable mirror of the amateur satellite databases from JE9PEL and SatNOGS."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "click",
+    "pandas",
+]
+
+[project.urls]
+Source = "https://github.com/palewire/amateur-satellite-database"
+Issues = "https://github.com/palewire/amateur-satellite-database/issues"
+
+[dependency-groups]
+dev = [
+    "click",
+    "deptry",
+    "pre-commit",
+    "ruff",
+    "ty",
+    "zizmor",
+]
+test = [
+    "pytest",
+    "pytest-timeout",
+]
+
+[tool.uv]
+# This is a set of scripts and data files, not a package to build or install.
+package = false
+default-groups = ["dev", "test"]
+
+[tool.ruff]
+target-version = "py311"
+preview = true
+
+[tool.ruff.lint]
+explicit-preview-rules = true
+select = [
+    "E", "F", "B", "C4", "DTZ", "G", "LOG", "W", "I", "UP", "N", "ANN", "YTT",
+    "S", "BLE", "FA", "ICN", "PIE", "Q", "RSE", "RET", "SLOT", "SIM", "TID",
+    "PTH", "PT", "TC", "FLY", "PERF", "RUF", "D",
+    "DOC201", "DOC402", "DOC403", "DOC501", "DOC502",
+]
+ignore = [
+    "E501",    # Line length
+    "S101",    # Allow assert
+    "SIM103",  # Allow for True/False returns after a test
+    "SIM108",  # Don't force ternary expressions
+    "SIM117",  # Allow for nested with statements
+    "PERF401", # For for appending to a list
+    "RUF001",  # Allow for curly quotes
+    "RUF005",  # Allow for adding lists
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = [
+    "D",       # Docstrings
+    "DOC",     # Docstring sections
+    "ANN",     # Annotations
+    "S105",    # Possible hardcoded password
+    "S108",    # Temp directory
+]
+"src/__init__.py" = [
+    "D104",    # Empty package marker, nothing to document
+]
+
+[tool.ruff.format]
+docstring-code-format = true
+
+[tool.pytest.ini_options]
+addopts = [
+    "--strict-config",
+    "--doctest-modules",
+    "--strict-markers",
+    "--durations=10",
+    "--durations-min=1.0",
+]
+testpaths = ["tests", "scripts"]
+python_files = "test_*.py"
+timeout = 60
+xfail_strict = true
+markers = [
+    "unit: Unit tests",
+    "component: Component tests",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:dateutil.*",
+]
+
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.src]
+include = ["src", "scripts"]
+exclude = [
+    "tests/**",
+    ".venv/**",
+    ".github/**",
+    "**/__pycache__",
+]
+
+[tool.ty.rules]
+invalid-argument-type = "error"
+invalid-explicit-return = "error"
+invalid-assignment = "error"
+missing-attribute = "error"
+possibly-missing-attribute = "error"
+no-matching-overload = "error"
+unsound-return = "error"
+possibly-unresolved-reference = "warn"
+unused-ignore-comment = "error"
+
+[tool.deptry.per_rule_ignores]
+# The scripts/ helpers run only in development, so a dev dependency is enough.
+DEP004 = ["click"]
